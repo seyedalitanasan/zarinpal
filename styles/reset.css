@@ -1,0 +1,40 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+::before,
+::after {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: "iranyekanwebregular", Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    direction: rtl;
+}
+
+a {
+    text-decoration-line: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+ul {
+    list-style-type: none;
+}
+
+button,
+input,
+textarea {
+    font-family: "iranyekanwebregular";
+    border: none;
+    outline: none;
+}
